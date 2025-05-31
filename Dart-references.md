@@ -1,5 +1,4 @@
 
-# Dart Function Features – Summary with Examples
 
 ## Anatomy of a Function
 Defines structure: name, parameters, return type, and body.
